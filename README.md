@@ -1,4 +1,4 @@
-Hacktoberfest-2026
+Hacktoberfest-2027
 
 **Checkout this Project as well [Annoying Button😡](https://annoyingsubmitbutton.netlify.app/) , It's hacktoberfest github : [https://github.com/fineanmol/Annoying-submit-button](https://github.com/fineanmol/Annoying-submit-button)**
 
@@ -14,7 +14,7 @@ Hacktoberfest { [Live Website](https://fineanmol.github.io/Hacktoberfest2026/)}
 
 P.S. Star ⭐ and Share this repository, if you had fun!! 😍
 
-Hacktoberfest 2026
+Hacktoberfest 2027
 ![Event Completed](/scripts/Event_Completed_.png)
 
 # 📌 Videos 📽️:
@@ -116,12 +116,12 @@ For more information on syncing forks [read this article from Github](https://he
 
 - Should I come closer to the text saying 'Don't come closer' on the left side of the home tab ?
   - Nope.
-- How many pull request (PR) must be made, if I want to get an awesome tshirt from Hacktoberfest 2026?
+- How many pull request (PR) must be made, if I want to get an awesome tshirt from Hacktoberfest 2027?
   - 4
-- How do I track my progress to get an awesome shirt from Hacktoberfest 2026?
+- How do I track my progress to get an awesome shirt from Hacktoberfest 2027?
   - [go to :](https://hacktoberfest.digitalocean.com/profile/). (Check Out Your Own Stats at Right Top)
-- What is the duration of Hacktoberfest 2026?
-  - It is from 1st october to 31st october 2026...
+- What is the duration of Hacktoberfest 2027?
+  - It is from 1st october to 31st october 2027...
 - What is the event for?
   - For the open source community engagement and learn how to contribute to open source.
 
